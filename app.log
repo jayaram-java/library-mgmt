@@ -553,3 +553,19 @@
 2025-12-20 14:56:37 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
 2025-12-20 14:56:39 INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
 2025-12-20 14:56:39 WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-12-20 14:56:45 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-20 14:56:49 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path '/library-mgmt'
+2025-12-20 14:56:49 INFO  c.v.l.LibraryManagementApplication - Started LibraryManagementApplication in 48.861 seconds (process running for 62.193)
+2025-12-20 14:57:02 INFO  o.a.c.c.C.[.[.[/library-mgmt] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-20 14:57:02 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-20 14:57:02 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 10 ms
+2025-12-20 14:57:06 WARN  o.a.c.util.SessionIdGeneratorBase - Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [185] milliseconds.
+2025-12-20 14:57:07 ERROR c.v.library.jwt.AuthEntryPointJwt - Unauthorized error: Full authentication is required to access this resource
+2025-12-20 14:58:09 INFO  c.v.l.serviceImpl.BookServiceImpl - books details: [com.velammal.library.model.Book@e54e4dd, com.velammal.library.model.Book@61367384, com.velammal.library.model.Book@53800116]
+2025-12-20 14:59:46 INFO  c.v.l.serviceImpl.BookServiceImpl - books details: [com.velammal.library.model.Book@537122b9, com.velammal.library.model.Book@7f7866fb, com.velammal.library.model.Book@3999ab99]
+2025-12-20 15:00:46 ERROR c.v.library.jwt.AuthEntryPointJwt - Unauthorized error: Full authentication is required to access this resource
+2025-12-20 15:00:58 ERROR c.v.library.jwt.AuthEntryPointJwt - Unauthorized error: Full authentication is required to access this resource
+2025-12-20 15:01:11 INFO  c.v.l.serviceImpl.BookServiceImpl - books details: [com.velammal.library.model.Book@75507a5f, com.velammal.library.model.Book@39e21d97, com.velammal.library.model.Book@6d09c659]
+2025-12-20 15:04:39 ERROR c.v.library.jwt.AuthEntryPointJwt - Unauthorized error: Full authentication is required to access this resource
+2025-12-20 15:05:13 INFO  c.v.l.serviceImpl.BookServiceImpl - books details: [com.velammal.library.model.Book@235fefb2, com.velammal.library.model.Book@6b26d130, com.velammal.library.model.Book@345efbc8]
+2025-12-20 15:05:18 ERROR c.v.library.jwt.AuthEntryPointJwt - Unauthorized error: Full authentication is required to access this resource
