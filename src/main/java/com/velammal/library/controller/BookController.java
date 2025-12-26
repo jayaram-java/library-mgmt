@@ -24,6 +24,7 @@ public class BookController {
 	@Autowired
 	BookService bookService;
 
+	// Book msg
 	@GetMapping("/message")
 	public String bookMessage() {
 
